@@ -99,6 +99,7 @@ OpenWeatherMapFramework/
 │           └── testng.xml
 │── target/
     └── allure-results/   (generated after tests)
+
 ## How It Meets Requirements
 
 ✅ Automated tests for a public microservice → OpenWeatherMap API
