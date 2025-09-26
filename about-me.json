@@ -1,0 +1,20 @@
+{
+  "name": "Pallavi Mugale",
+  "role": "QA Automation Engineer",
+  "skills": {
+    "programming": ["Java", "JavaScript"],
+    "testing_frameworks": ["TestNG", "JUnit", "Selenium", "RestAssured"],
+    "tools": ["Maven", "Git", "Jenkins", "Postman", "Allure Reports"]
+  },
+  "experience": {
+    "years": 4,
+    "domains": ["API Testing", "UI Testing", "Automation Framework Development"]
+  },
+  "strengths": [
+    "Problem solving",
+    "Attention to detail",
+    "Quick learner",
+    "Team collaboration"
+  ],
+  "goals": "To build scalable automation frameworks and grow into a Test Automation Architect role"
+}
